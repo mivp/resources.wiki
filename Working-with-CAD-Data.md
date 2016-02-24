@@ -5,8 +5,7 @@ For example to show models generated with **sketchup** export them as collada fi
 Here is a
 [complete list of file formats supported by openscenegraph](http://trac.openscenegraph.org/projects/osg/wiki/Support/UserGuides/Plugins)
 
-
-[[File:ucsd.jpg|600px|thumb|right|Building at University of California, San Diego]]
+![Building at University of California, San Diego](https://www.google.com.au/imgres?imgurl=https://evl.uic.edu/resizedImages/2560x1440-_ljl2789.jpg&imgrefurl=https://www.evl.uic.edu/related.php?id%3D6%26related%3D5&h=1440&w=2560&tbnid=EgpAu9li5KdudM:&docid=Pi8VIhoeY59TjM&ei=PhXNVsSRFObwmAXuipigBA&tbm=isch&ved=0ahUKEwjEqJmLrY_LAhVmOKYKHW4FBkQQMwhMKCUwJQ)
 
 ## Supported CAD Software and their preferred exchange formats 
 
@@ -21,6 +20,5 @@ Programm / File format extension
 * SolidWorks .3DS
 
 ## My software is not on the list, what now 
-First have a look the [http://trac.openscenegraph.org/projects/osg/wiki/Support/UserGuides/Plugins|complete list file formats supported by OpenSceneGraph] and if you still can't find anything useful write us an email to  david.g.barnes(at)monash.edu
-
+First have a look the [complete list file formats supported by OpenSceneGraph](http://trac.openscenegraph.org/projects/osg/wiki/Support/UserGuides/Plugins) and if you still can't find anything useful write us an email to  david.g.barnes(at)monash.edu
 
